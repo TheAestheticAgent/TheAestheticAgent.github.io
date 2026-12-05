@@ -1,0 +1,8 @@
+permalink: /blog/:title.html
+timezone: Europe/London
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
